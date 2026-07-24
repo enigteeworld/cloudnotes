@@ -121,7 +121,7 @@ export function NoteCard({
           className="w-full bg-transparent text-lg font-semibold text-gray-800 outline-none placeholder:text-gray-400"
         />
 
-        <div className="flex items-center gap-1 opacity-0 transition-opacity group-hover:opacity-100">
+        <div className="flex items-center gap-1 opacity-100 transition-opacity sm:opacity-0 sm:group-hover:opacity-100">
           <button
             onClick={() => onTogglePin(note.id, note.is_pinned)}
             className={`rounded-lg p-1.5 transition-colors ${
